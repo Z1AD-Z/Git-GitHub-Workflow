@@ -1,5 +1,24 @@
 # Git & GitHub Workflow
 
+<p align="center">
+  <img src="assets/git-workflow.png" alt="Git & GitHub Workflow" width="850">
+</p>
+
+<p align="center">
+  <strong>A Practical Guide to Git, GitHub, Collaboration & Professional Development Workflows</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-Collaboration-181717?logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Documentation-Markdown-000000?logo=markdown&logoColor=white" alt="Markdown">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-orange" alt="Project Status">
+</p>
+
+---
+
+
 A structured, technically detailed reference on Git and GitHub — covering version control fundamentals, day-to-day commands, branching strategies, collaboration workflows, GitHub Actions, and professional development practices.
 
 This repository is organized as a progressive curriculum: each numbered directory builds on the one before it, moving from core concepts to advanced tooling and real-world workflows. It is intended as both a learning resource and a working reference for repository, branch, and release management.
