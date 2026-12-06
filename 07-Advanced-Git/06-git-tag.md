@@ -18,7 +18,7 @@ For projects where provenance matters — verifying that a release genuinely cam
 
 ## How It Works
 
-Signing a tag requires a configured GPG key associated with the committer's identity. `git tag -s` creates the tag and signs it in one step; verification (`git tag -v`) checks the signature against the corresponding public key in the local GPG keyring. Unsigned annotated and lightweight tags carry no such guarantee — anyone with push access could, in principle, create or move a tag with the same name (though GitHub restricts tag deletion/recreation by default without elevated permissions).
+Signing a tag requires a configured GPG key associated with the committer's identity. `git tag -s` creates the tag and signs it in one step; verification (`git tag -v`) checks the signature against the corresponding public key in the local GPG keyring. Unsigned annotated and lightweight tags carry no such guarantee — users with sufficient repository permissions may be able to create, update, or delete tags unless the repository has configured rules to restrict these actions. On GitHub, tag protection can be configured through Tag Rulesets, which allow repository administrators to control tag creation, updates, and deletions.
 
 ## Commands / Syntax
 
