@@ -57,3 +57,11 @@ This repository follows the conventions documented in [06-Professional-Git-Workf
 ## Code of Conduct
 
 Participation in this project is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Author
+
+**Z1AD-Z**
+
+Computer Science Student | Systems & Networks | Cybersecurity
+
+- GitHub: [@Z1AD-Z](https://github.com/Z1AD-Z)

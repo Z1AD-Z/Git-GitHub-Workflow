@@ -29,3 +29,12 @@ Instances of unacceptable behavior may be reported by opening an issue tagged `c
 ## Attribution
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1.
+
+
+## Author
+
+**Z1AD-Z**
+
+Computer Science Student | Systems & Networks | Cybersecurity
+
+- GitHub: [@Z1AD-Z](https://github.com/Z1AD-Z)

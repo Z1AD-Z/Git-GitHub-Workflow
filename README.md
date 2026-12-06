@@ -64,3 +64,11 @@ Contributions, corrections, and clarifications are welcome. See [CONTRIBUTING.md
 ## License
 
 This repository is distributed under the MIT License. See [LICENSE](LICENSE) for details.
+
+## Author
+
+**Z1AD-Z**
+
+Computer Science Student | Systems & Networks | Cybersecurity
+
+- GitHub: [@Z1AD-Z](https://github.com/Z1AD-Z)
