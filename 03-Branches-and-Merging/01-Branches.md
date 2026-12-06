@@ -10,12 +10,17 @@ Branching allows multiple lines of work to exist simultaneously within the same 
 
 Isolating work in branches solves a concrete problem: without branches, all changes would accumulate on a single line of history, making it impossible to work on something experimental or long-running without risking the stability of the main codebase. Branches let a team keep a deployable `main` branch stable while feature work happens in parallel, isolated lines that are only merged in once complete and reviewed.
 
+
 ## Core Concepts
 
-- **Branch** — technically, a 41-byte text file in `.git/refs/heads/` containing the hash of the commit it currently points to. Nothing more.
+- **Branch** — a lightweight, movable reference to a commit. It represents a line of development and automatically advances as new commits are created on that branch. Git stores branch references internally, typically as loose references in `.git/refs/heads/` or as packed references in the `packed-refs` file.
+
 - **HEAD** — a special reference indicating the currently checked-out branch (or, in "detached HEAD" state, a specific commit rather than a branch).
+
 - **Default branch** — the branch checked out by default in a new repository and typically treated as the authoritative, deployable line of history (commonly named `main`).
+
 - **Divergence** — what happens when two branches each gain commits the other doesn't have, after previously sharing a common history.
+
 
 ## How It Works
 
