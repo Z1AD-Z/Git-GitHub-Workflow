@@ -11,7 +11,7 @@ This repository is a documentation project. Contributions are evaluated on techn
 
 ## Before You Start
 
-1. Check open [Issues](../../issues) to see if the change is already being tracked.
+1. Check open [Issues](https://github.com/Z1AD-Z/Git-GitHub-Workflow/issues) to see if the change is already being tracked.
 2. For substantial additions (a new section or lab), open an issue first to discuss scope before writing content.
 3. For small fixes (typos, broken links, minor clarifications), a pull request without a prior issue is fine.
 
