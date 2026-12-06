@@ -13,7 +13,7 @@ Reflog is the practical answer to "I think I just lost work" — a category of p
 ## Core Concepts
 
 - **Reflog is local and per-machine** — it is stored in `.git/logs`, not part of the repository's shared history, and is not transferred by clone, push, or pull. It only reflects operations performed on this specific local repository.
-- **Retention** — unreachable commits and their reflog entries are eventually removed by garbage collection (`git gc`), typically after 90 days by default for unreachable commits (30 for the reflog entries themselves) — recovery is not indefinite.
+- **Retention** — reflog entries are subject to expiration during Git maintenance. By default, entries are retained for 90 days (`gc.reflogExpire`), while entries referring to commits that are no longer reachable from the current tip are retained for 30 days (`gc.reflogExpireUnreachable`). Unreachable Git objects are normally subject to a separate pruning grace period of 2 weeks (`gc.pruneExpire`). These are default values and can be changed through Git configuration — recovery is not guaranteed indefinitely.
 - **HEAD reflog vs. branch reflog** — `git reflog` by default shows the log for `HEAD`; each branch also has its own reflog, viewable individually.
 
 ## How It Works
